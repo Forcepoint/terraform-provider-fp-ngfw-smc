@@ -9,9 +9,9 @@
 
 | SMC Version | SMC Provider recommended        |
 | ----------- | ------------------------------- |
-|    7.3.x    | Use version for SMC 7.4.x setup with SMC API 7.3 (*)  |
-|    7.4.x    | Use latest version 1.74x.y      |
-|    7.5.x    | Use latest version 1.75x.y  -- or latest version for 7.4.1 (**) |
+|    7.3.x    | Use latest fp-ngfw-smc terraform version 1.74x.y **setup with SMC API 7.3** (*)  |
+|    7.4.x    | Use latest fp-ngfw-smc terraform version 1.74x.y      |
+|    7.5.x    | UUse latest fp-ngfw-smc terraform version  -- or latest version for 7.4.1 (**) |
 
 > (*) **SMC 7.3.x does not officially support the SMC Terraform Provider**.
 The Terraform provider released for **SMC 7.4.x**, which uses SMC API version 7.3, is mostly compatible with SMC 
