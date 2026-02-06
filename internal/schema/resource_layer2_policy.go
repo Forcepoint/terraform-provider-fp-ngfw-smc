@@ -25,7 +25,7 @@ type Layer2PolicyResource struct {
 
 // Schema defines the schema for the Layer2Policy resource.
 func (r *Layer2PolicyResource) Schema(ctx context.Context, _ resource.SchemaRequest, resp *resource.SchemaResponse) {
-	use_hcl2, err := config.IsHcl2Enabled(common.PROVIDER_NAME + "_" + r.ResourceType)
+	use_hcl2, err := config.IsHcl2Enabled(common.PROVIDER_TYPE_NAME + "_" + r.ResourceType)
 	if err != nil {
 		resp.Diagnostics.AddError(
 			"Error getting HCL2 setting",

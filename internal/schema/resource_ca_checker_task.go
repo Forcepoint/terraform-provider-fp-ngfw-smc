@@ -25,7 +25,7 @@ type CaCheckerTaskResource struct {
 
 // Schema defines the schema for the CaCheckerTask resource.
 func (r *CaCheckerTaskResource) Schema(ctx context.Context, _ resource.SchemaRequest, resp *resource.SchemaResponse) {
-	use_hcl2, err := config.IsHcl2Enabled(common.PROVIDER_NAME + "_" + r.ResourceType)
+	use_hcl2, err := config.IsHcl2Enabled(common.PROVIDER_TYPE_NAME + "_" + r.ResourceType)
 	if err != nil {
 		resp.Diagnostics.AddError(
 			"Error getting HCL2 setting",

@@ -92,7 +92,7 @@ type VirtualIpsResourceModel struct {
 	SystemKey                                types.Int64                                        `tfsdk:"system_key" json:"system_key,optional,omitempty" fpro:"system_key"`
 	TcpResetSensitivity                      types.String                                       `tfsdk:"tcp_reset_sensitivity" json:"tcp_reset_sensitivity,optional,omitempty" `
 	TesterParameters                         *TesterParametersResourceModel                     `tfsdk:"tester_parameters" json:"tester_parameters,optional,omitempty" `
-	Tests                                    *[]TestEntryWrapperResourceModel                   `tfsdk:"tests" json:"tests,optional,omitempty" `
+	Tests                                    *[]AbstractTestEntryResourceModel                  `tfsdk:"tests" json:"tests,optional,omitempty" `
 	TlsClientProtection                      *TlsClientProtectionWrapperResourceModel           `tfsdk:"tls_client_protection" json:"tls_client_protection,optional,omitempty" `
 	TlsCrlChecks                             types.Bool                                         `tfsdk:"tls_crl_checks" json:"tls_crl_checks,optional,omitempty" `
 	TlsCryptographySuiteSetRef               types.String                                       `tfsdk:"tls_cryptography_suite_set_ref" json:"tls_cryptography_suite_set_ref,optional,omitempty" `

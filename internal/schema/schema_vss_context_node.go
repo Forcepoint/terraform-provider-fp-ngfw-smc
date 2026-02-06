@@ -129,8 +129,8 @@ func getVssContextNodeSchemaBlocksInternal(ctx context.Context) map[string]schem
 		},
 		"tests": schema.ListNestedBlock{
 			NestedObject: schema.NestedBlockObject{
-				Attributes: GetTestEntryWrapperSchemaAttributes(ctx),
-				Blocks:     GetTestEntryWrapperSchemaBlocks(ctx),
+				Attributes: GetAbstractTestEntrySchemaAttributes(ctx),
+				Blocks:     GetAbstractTestEntrySchemaBlocks(ctx),
 			},
 		},
 	}

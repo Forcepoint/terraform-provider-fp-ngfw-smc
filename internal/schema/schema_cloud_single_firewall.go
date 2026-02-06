@@ -648,8 +648,8 @@ func getCloudSingleFirewallSchemaBlocksInternal(ctx context.Context) map[string]
 		},
 		"tests": schema.ListNestedBlock{
 			NestedObject: schema.NestedBlockObject{
-				Attributes: GetTestEntryWrapperSchemaAttributes(ctx),
-				Blocks:     GetTestEntryWrapperSchemaBlocks(ctx),
+				Attributes: GetAbstractTestEntrySchemaAttributes(ctx),
+				Blocks:     GetAbstractTestEntrySchemaBlocks(ctx),
 			},
 		},
 		"tls_client_protection": schema.SingleNestedBlock{
