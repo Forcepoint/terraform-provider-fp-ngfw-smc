@@ -25,7 +25,7 @@ type Ospfv2KeyChainResource struct {
 
 // Schema defines the schema for the Ospfv2KeyChain resource.
 func (r *Ospfv2KeyChainResource) Schema(ctx context.Context, _ resource.SchemaRequest, resp *resource.SchemaResponse) {
-	use_hcl2, err := config.IsHcl2Enabled(common.PROVIDER_NAME + "_" + r.ResourceType)
+	use_hcl2, err := config.IsHcl2Enabled(common.PROVIDER_TYPE_NAME + "_" + r.ResourceType)
 	if err != nil {
 		resp.Diagnostics.AddError(
 			"Error getting HCL2 setting",

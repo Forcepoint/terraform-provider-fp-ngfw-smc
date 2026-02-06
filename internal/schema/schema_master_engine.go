@@ -670,8 +670,8 @@ func getMasterEngineSchemaBlocksInternal(ctx context.Context) map[string]schema.
 		},
 		"tests": schema.ListNestedBlock{
 			NestedObject: schema.NestedBlockObject{
-				Attributes: GetTestEntryWrapperSchemaAttributes(ctx),
-				Blocks:     GetTestEntryWrapperSchemaBlocks(ctx),
+				Attributes: GetAbstractTestEntrySchemaAttributes(ctx),
+				Blocks:     GetAbstractTestEntrySchemaBlocks(ctx),
 			},
 		},
 		"tls_client_protection": schema.SingleNestedBlock{

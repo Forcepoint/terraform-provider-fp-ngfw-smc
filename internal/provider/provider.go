@@ -46,7 +46,7 @@ type SmcProviderModel struct {
 
 // Metadata returns the provider type name and version.
 func (p *SmcProvider) Metadata(_ context.Context, _ provider.MetadataRequest, resp *provider.MetadataResponse) {
-	resp.TypeName = common.PROVIDER_NAME
+	resp.TypeName = common.PROVIDER_TYPE_NAME
 	resp.Version = p.version
 }
 

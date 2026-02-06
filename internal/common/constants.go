@@ -1,3 +1,4 @@
 package common
 
-const PROVIDER_NAME = "smc"
+// todo should be generated
+const PROVIDER_TYPE_NAME = "smc"

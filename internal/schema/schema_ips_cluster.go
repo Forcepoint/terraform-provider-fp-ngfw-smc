@@ -486,8 +486,8 @@ func getIpsClusterSchemaBlocksInternal(ctx context.Context) map[string]schema.Bl
 		},
 		"tests": schema.ListNestedBlock{
 			NestedObject: schema.NestedBlockObject{
-				Attributes: GetTestEntryWrapperSchemaAttributes(ctx),
-				Blocks:     GetTestEntryWrapperSchemaBlocks(ctx),
+				Attributes: GetAbstractTestEntrySchemaAttributes(ctx),
+				Blocks:     GetAbstractTestEntrySchemaBlocks(ctx),
 			},
 		},
 		"tls_client_protection": schema.SingleNestedBlock{

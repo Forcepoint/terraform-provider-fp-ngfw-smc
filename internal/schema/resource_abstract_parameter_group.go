@@ -25,7 +25,7 @@ type AbstractParameterGroupResource struct {
 
 // Schema defines the schema for the AbstractParameterGroup resource.
 func (r *AbstractParameterGroupResource) Schema(ctx context.Context, _ resource.SchemaRequest, resp *resource.SchemaResponse) {
-	use_hcl2, err := config.IsHcl2Enabled(common.PROVIDER_NAME + "_" + r.ResourceType)
+	use_hcl2, err := config.IsHcl2Enabled(common.PROVIDER_TYPE_NAME + "_" + r.ResourceType)
 	if err != nil {
 		resp.Diagnostics.AddError(
 			"Error getting HCL2 setting",
@@ -48,7 +48,7 @@ func NewAbstractParameterGroupResource() resource.Resource {
 	tflog.Debug(context.Background(), "Initializing AbstractParameterGroup resource")
 	r := &AbstractParameterGroupResource{
 		ResourceBase: smcresource.ResourceBase[AbstractParameterGroupResourceModel]{
-			ResourceType:  "AbstractParameterGroup",
+			ResourceType:  "abstract_parameter_group",
 			IsSubResource: true,
 		},
 	}
