@@ -133,7 +133,7 @@ To enable experimental resources, edit the config file
 To get the list of available resources:
 
 ```bash
-terraform providers schema -json|jq -r '.provider_schemas["registry.terraform.io/forcepoint/smc"].resource_schemas|keys[]'
+terraform providers schema -json|jq -r '.provider_schemas["registry.terraform.io/forcepoint/fp-ngfw-smc"].resource_schemas|keys[]'
 ```
 
 
