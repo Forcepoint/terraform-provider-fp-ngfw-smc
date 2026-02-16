@@ -12,7 +12,6 @@ https://registry.terraform.io/providers/forcepoint/fp-ngfw-smc/latest/docs
 
 - [Terraform](https://www.terraform.io/downloads.html) 0.14.x +
 - [Go](https://golang.org/doc/install) 1.25.x
-- [Go releaser](https://goreleaser.com/install/) 2.13.x
 
 ## Building the Provider
 
