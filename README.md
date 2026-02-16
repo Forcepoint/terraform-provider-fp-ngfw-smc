@@ -33,7 +33,6 @@ You can still build the provider locally using the following command:
 ```shell
 make build
 ```
-The build process relies on a Docker container, which will be automatically pulled and used locally during compilation.
 
 ## OpenAPI model and version mapping
 The provider implementation is generated from the SMC API OpenAPI specification.
