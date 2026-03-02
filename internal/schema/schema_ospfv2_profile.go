@@ -93,12 +93,6 @@ func GetOspfv2ProfileSchemaAttributes(ctx context.Context) map[string]schema.Att
 			Computed:    true,
 			Description: "Indicates if the element is read-only. This field is not required.",
 		},
-		"redistribution_entry": schema.MapAttribute{
-			Optional:    true,
-			Description: "This represents a Dynamic Routing Redistribution Entry, which defines how routes are redistributed between different routing protocols or from the kernel, static, or connected routes.",
-			ElementType: types.StringType,
-			CustomType:  customfield.NewMapType[types.String](ctx),
-		},
 		"system": schema.BoolAttribute{
 			Computed:    true,
 			Description: "Indicates if the element is a System element. This field is not required.",
@@ -138,5 +132,12 @@ func getOspfv2ProfileSchemaBlocksInternal(ctx context.Context) map[string]schema
 		}
 		ctx = context.WithValue(ctx, "max_recursion", max_recursion-1)
 	}
-	return map[string]schema.Block{}
+	return map[string]schema.Block{
+		"redistribution_entry": schema.ListNestedBlock{
+			NestedObject: schema.NestedBlockObject{
+				Attributes: GetDynamicRoutingRedistributionEntrySchemaAttributes(ctx),
+				Blocks:     GetDynamicRoutingRedistributionEntrySchemaBlocks(ctx),
+			},
+		},
+	}
 }

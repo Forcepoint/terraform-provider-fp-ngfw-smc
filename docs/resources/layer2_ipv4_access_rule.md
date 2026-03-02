@@ -8,7 +8,8 @@ description: |-
 # smc_layer2_ipv4_access_rule (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a Firewall Layer 2 IPv4 Access Rule. It defines how one type of IPv4 connection is handled by providing matching criteria based on the source, destination, and protocol information.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a Firewall Layer 2 IPv4 Access Rule. It defines how one type of IPv4 connection is handled by providing matching criteria based on the source, destination, and protocol information.
 
 
 

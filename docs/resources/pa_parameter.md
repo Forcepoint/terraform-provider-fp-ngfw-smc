@@ -8,7 +8,8 @@ description: |-
 # smc_pa_parameter (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a parameter for the Protocol Agent, allowing for detailed configuration of agent settings.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a parameter for the Protocol Agent, allowing for detailed configuration of agent settings.
 
 
 

@@ -67,5 +67,5 @@ func (r *PhysicalInterfaceResourceModel) GetSliceIds(ctx context.Context) []stri
 	if r.InterfaceId.IsNull() || r.InterfaceId.IsUnknown() {
 		return nil
 	}
-	return []string{r.InterfaceId.ValueString()}
+	return []string{r.InterfaceId.String()}
 }

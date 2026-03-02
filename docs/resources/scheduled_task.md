@@ -8,7 +8,8 @@ description: |-
 # smc_task_schedule (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a schedule entry for a task element, defining when and how often the task should be executed.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a schedule entry for a task element, defining when and how often the task should be executed.
 
 
 

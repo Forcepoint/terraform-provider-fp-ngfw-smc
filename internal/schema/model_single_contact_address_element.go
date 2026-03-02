@@ -26,5 +26,5 @@ func (r *SingleContactAddressElementResourceModel) GetSliceIds(ctx context.Conte
 	if r.Address.IsNull() || r.Address.IsUnknown() {
 		return nil
 	}
-	return []string{r.Address.ValueString()}
+	return []string{r.Address.String()}
 }

@@ -8,7 +8,8 @@ description: |-
 # smc_virtual_physical_interface (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a virtual physical interface for the Virtual Firewall, Virtual Firewall Layer 2, and Virtual IPS.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a virtual physical interface for the Virtual Firewall, Virtual Firewall Layer 2, and Virtual IPS.
 
 
 

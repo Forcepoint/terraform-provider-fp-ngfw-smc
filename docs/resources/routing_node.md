@@ -11,15 +11,30 @@ This represents a Routing Node in the Security Management Client, which is used 
 
 ## Examples
 
-- [getting_started/main.tf](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/getting_started/main.tf): Declares a routing node for a firewall engine.
+- [getting_started/main.tf](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/engines/routing_node): Declares a routing node for a firewall engine.
 
 This snippet shows use of the `smc_routing_node` resource to define the routing structure for a firewall cluster, referencing interfaces and routes.
 
 ```hcl
 resource "smc_routing_node" "tf_single_fw" {
-  id           = smc_single_fw.tf_sample_fw.link.routing
-  level        = "engine_cluster"
-  routing_node = [module.route_intf0.value]
+  id    = smc_single_fw.tf_single_fw1.link.routing
+  level = "engine_cluster"
+  routing_node {
+    level = "interface"
+    name  = "Interface 0"
+    routing_node {
+      level = "network"
+      href  = smc_network.tf_sample_network_single_1.id
+      routing_node {
+        level = "gateway"
+        href  = smc_router.tf_sample_router_1.id
+        routing_node {
+          level = "any"
+          href  = data.smc_href.any_network.id
+        }
+      }
+    }
+  }
 }
 ```
 

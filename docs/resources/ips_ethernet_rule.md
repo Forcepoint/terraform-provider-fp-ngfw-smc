@@ -8,7 +8,8 @@ description: |-
 # smc_ips_ethernet_rule (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents an Ethernet Rule. It defines which Ethernet traffic is allowed or discarded by a Sensor in Transparent Access Control Mode.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents an Ethernet Rule. It defines which Ethernet traffic is allowed or discarded by a Sensor in Transparent Access Control Mode.
 
 
 

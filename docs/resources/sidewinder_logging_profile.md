@@ -8,7 +8,8 @@ description: |-
 # smc_sidewinder_logging_profile (Resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a Sidewinder Logging Profile, which contains settings for logging in Sidewinder.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a Sidewinder Logging Profile, which contains settings for logging in Sidewinder.
 
 
 

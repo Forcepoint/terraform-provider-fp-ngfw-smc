@@ -8,7 +8,8 @@ description: |-
 # smc_reg_exp_situation_parameter_value (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a regular expression parameter value within a situation, allowing for the application of specific regular expressions to the situation's parameters.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a regular expression parameter value within a situation, allowing for the application of specific regular expressions to the situation's parameters.
 
 
 

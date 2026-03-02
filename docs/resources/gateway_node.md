@@ -11,23 +11,26 @@ This represents a gateway node, which is used to manage the VPN topology and its
 
 ## Examples
 
-- [two_gateway_in_one_engine_disabled/main.tf](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/sdwan/policy_based_vpn/two_gateway_in_one_engine_disabled/main.tf): Adds gateway nodes (central) in a policy-based VPN SD-WAN scenario.
+- [external_gateway example](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/sdwan/external_gateway/main.tf): Adds gateway nodes (central) in a policy-based VPN SD-WAN scenario.
 
-This example illustrates the configuration of `smc_gateway_node` resources for central gateways in a VPN configuration. Each gateway node is linked to a VPN resource and references an internal gateway for SD-WAN.
+This example illustrates the configuration of `smc_gateway_node`
+resources for central gateways in a VPN configuration. Each gateway
+node is linked to a VPN resource and references an internal gateway
+for SD-WAN.
 
 ```hcl
-resource "smc_gateway_node" "tf_sample_gateway_1_node" {
+resource "smc_gateway_node" "tf_sample_central_gateway" {
   from_ref   = smc_vpn.tf_sample_vpn.link.central_gateway_node
-  name       = "tf_sample_gateway_node_1"
+  name       = "tf_sample_central_gateway"
   node_usage = "central"
-  gateway    = data.smc_sub_href.internal_gateway_1_ref.id
+  gateway    = data.smc_sub_href.internal_gateway["fw1"].id
 }
 
-resource "smc_gateway_node" "tf_sample_gateway_2_node" {
-  from_ref   = smc_vpn.tf_sample_vpn.link.central_gateway_node
-  name       = "tf_sample_gateway_node_2"
-  node_usage = "central"
-  gateway    = data.smc_sub_href.internal_gateway_2_ref.id
+resource "smc_gateway_node" "tf_sample_satellite_gateway2" {
+  from_ref   = smc_vpn.tf_sample_vpn.link.satellite_gateway_node
+  name       = "tf_sample_satellite_external_gw"
+  node_usage = "satellite"
+  gateway    = smc_external_gateway.external_gateway.id
 }
 ```
 

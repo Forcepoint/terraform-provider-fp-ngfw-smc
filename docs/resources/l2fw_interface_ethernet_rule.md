@@ -8,7 +8,8 @@ description: |-
 # smc_l2_interface_ethernet_rule (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a L2FW Interface Ethernet Rule. It defines which Ethernet traffic is allowed or discarded by a NGFW in Transparent Access Control Mode.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a L2FW Interface Ethernet Rule. It defines which Ethernet traffic is allowed or discarded by a NGFW in Transparent Access Control Mode.
 
 
 

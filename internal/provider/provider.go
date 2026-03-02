@@ -69,7 +69,7 @@ func (p *SmcProvider) Schema(_ context.Context, _ provider.SchemaRequest, resp *
 			},
 			"api_version": schema.StringAttribute{
 				MarkdownDescription: "The API version to use for request",
-				Required:            true,
+				Optional:            true,
 			},
 			"trusted_cert": schema.StringAttribute{
 				MarkdownDescription: "PEM-encoded certificate content to trust for HTTPS connections.",
@@ -95,10 +95,14 @@ func (p *SmcProvider) Configure(ctx context.Context, req provider.ConfigureReque
 
 	url := data.URL.ValueString()
 	apikey := data.APIKey.ValueString()
-	apiVersion := data.APIVersion.ValueString()
 	verifySSL := true
 	trustedCert := ""
 	domain := ""
+	apiVersion := smcSchema.DefaultAPIVersion
+
+	if !data.APIVersion.IsNull() {
+		apiVersion = data.APIVersion.ValueString()
+	}
 
 	if !data.Domain.IsNull() {
 		domain = data.Domain.ValueString()

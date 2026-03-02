@@ -8,7 +8,8 @@ description: |-
 # smc_multi_contact_mvia (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a list of multi contact address elements, which are used to manage multiple contact addresses in the system.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a list of multi contact address elements, which are used to manage multiple contact addresses in the system.
 
 ## Examples
 

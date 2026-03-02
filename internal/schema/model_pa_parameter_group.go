@@ -40,5 +40,5 @@ func (r *PaParameterGroupResourceModel) GetSliceIds(ctx context.Context) []strin
 	if r.Name.IsNull() || r.Name.IsUnknown() {
 		return nil
 	}
-	return []string{r.Name.ValueString()}
+	return []string{r.Name.String()}
 }

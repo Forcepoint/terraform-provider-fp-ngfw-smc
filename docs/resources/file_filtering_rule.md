@@ -8,7 +8,8 @@ description: |-
 # smc_file_filtering_rule (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a File Filtering Rule. It can be used to match and filter files based on various criteria.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a File Filtering Rule. It can be used to match and filter files based on various criteria.
 
 
 

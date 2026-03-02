@@ -52,5 +52,5 @@ func (r *ProxyServerResourceModel) GetSliceIds(ctx context.Context) []string {
 	if r.Name.IsNull() || r.Name.IsUnknown() {
 		return nil
 	}
-	return []string{r.Name.ValueString()}
+	return []string{r.Name.String()}
 }
