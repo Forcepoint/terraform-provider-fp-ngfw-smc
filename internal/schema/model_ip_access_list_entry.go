@@ -29,5 +29,5 @@ func (r *IpAccessListEntryResourceModel) GetSliceIds(ctx context.Context) []stri
 	if r.Subnet.IsNull() || r.Subnet.IsUnknown() {
 		return nil
 	}
-	return []string{r.Subnet.ValueString()}
+	return []string{r.Subnet.String()}
 }

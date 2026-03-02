@@ -11,8 +11,6 @@ This represents a Log Server, which is a component of the Management Center resp
 
 ## Examples
 
-- [Log Server Example](../../test/perf_disabled/csv_deployment/main.tf)
-
 Defines an SMC Log Server resource for receiving logs from engines.
 
 ```hcl

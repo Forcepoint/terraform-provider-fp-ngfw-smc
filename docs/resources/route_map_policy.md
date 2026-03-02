@@ -11,7 +11,7 @@ This represents a Route Map Policy for the Dynamic Routing Firewall settings, wh
 
 ## Examples
 
-- [Route Map Example](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/engines/dynamic_routing/routing_node_bgp/main.tf)
+- [Route Map Example](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/examples/engines/dynamic_routing/route_map/)
 
 A `smc_route_map` provides route filtering or modification capabilities for imported and exported routes.
 
@@ -19,6 +19,36 @@ A `smc_route_map` provides route filtering or modification capabilities for impo
 resource "smc_route_map" "route_map" {
   name    = "tf_route_map"
   comment = var.resource_comment
+}
+
+resource "smc_route_map_rule" "rule_1" {
+  from_ref    = smc_route_map.route_map.link.route_map_rules
+  action      = "permit"
+  finish      = false
+  is_disabled = false
+  match_condition {
+    metric = 10
+    rank   = 1
+    type   = "metric"
+  }
+  name = "route_map_rule_1"
+  rank = 1.0
+  route_entry_settings {
+    as_path_type                  = "dont_modify"
+    community_type                = "dont_modify"
+    extended_community_entry_type = "rt"
+    extended_community_type       = "dont_modify"
+    ipv4_next_hop {
+      next_hop_peer_address = false
+      next_hop_ref          = smc_router.tf_example_router.id
+    }
+    ipv6_global_next_hop {
+      next_hop_peer_address = false
+    }
+    ipv6_local_next_hop {
+      next_hop_peer_address = false
+    }
+  }
 }
 ```
 

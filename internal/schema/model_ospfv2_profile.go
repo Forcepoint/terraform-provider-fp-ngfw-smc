@@ -32,7 +32,7 @@ type Ospfv2ProfileResourceModel struct {
 	Locked              types.Bool                                         `tfsdk:"locked" json:"locked,optional,omitempty" fpro:"locked"`
 	Name                types.String                                       `tfsdk:"name" json:"name,optional,omitempty" `
 	ReadOnly            types.Bool                                         `tfsdk:"read_only" json:"read_only,optional,omitempty" fpro:"read_only"`
-	RedistributionEntry customfield.Map[types.String]                      `tfsdk:"redistribution_entry" json:"redistribution_entry,optional,omitempty" `
+	RedistributionEntry *[]DynamicRoutingRedistributionEntryResourceModel  `tfsdk:"redistribution_entry" json:"redistribution_entry,optional,omitempty" `
 	System              types.Bool                                         `tfsdk:"system" json:"system,optional,omitempty" fpro:"system"`
 	SystemKey           types.Int64                                        `tfsdk:"system_key" json:"system_key,optional,omitempty" fpro:"system_key"`
 	Trashed             types.Bool                                         `tfsdk:"trashed" json:"trashed,optional,omitempty" fpro:"trashed"`
@@ -42,5 +42,5 @@ func (r *Ospfv2ProfileResourceModel) GetSliceIds(ctx context.Context) []string {
 	if r.Name.IsNull() || r.Name.IsUnknown() {
 		return nil
 	}
-	return []string{r.Name.ValueString()}
+	return []string{r.Name.String()}
 }

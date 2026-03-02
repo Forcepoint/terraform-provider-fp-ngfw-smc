@@ -8,7 +8,8 @@ description: |-
 # smc_lldp_profile (Resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a LLDP Profile, which is used to configure the LLDP (Link Layer Discovery Protocol) settings for devices.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a LLDP Profile, which is used to configure the LLDP (Link Layer Discovery Protocol) settings for devices.
 
 
 

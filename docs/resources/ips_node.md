@@ -8,7 +8,8 @@ description: |-
 # smc_ips_node (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents an individual IPS Engine Node in the Security Management Client, which is a device that runs IPS software as part of a IPS Cluster or a Single IPS.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents an individual IPS Engine Node in the Security Management Client, which is a device that runs IPS software as part of a IPS Cluster or a Single IPS.
 
 
 

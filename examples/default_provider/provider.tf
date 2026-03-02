@@ -19,7 +19,7 @@ variable "url" {
 
 variable "api_version" {
   type    = string
-  default = "7.4"
+  default = null
 }
 
 variable "trusted_cert" {

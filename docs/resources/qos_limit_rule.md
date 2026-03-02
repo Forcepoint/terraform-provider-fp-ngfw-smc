@@ -8,7 +8,8 @@ description: |-
 # smc_limit_rule (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a QoS Limit Rule. It can be used to set limits on network traffic based on various parameters.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a QoS Limit Rule. It can be used to set limits on network traffic based on various parameters.
 
 
 

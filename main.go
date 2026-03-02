@@ -13,6 +13,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/providerserver"
 	// "github.com/terraform-providers/terraform-provider-smc/internal/config"
 	"github.com/terraform-providers/terraform-provider-smc/internal/provider"
+	smcSchema "github.com/terraform-providers/terraform-provider-smc/internal/schema"
 	"github.com/terraform-providers/terraform-provider-smc/internal/smc"
 )
 
@@ -22,7 +23,7 @@ const PROVIDER_ADDRESS = "registry.terraform.io/forcepoint/fp-ngfw-smc"
 // to appropriate values for the compiled binary.
 // https://goreleaser.com/cookbooks/using-main.version/
 var (
-	version = "0.0.1"
+	version = smcSchema.ProviderVersion
 	commit  = "none"
 	date    = "unknown"
 )

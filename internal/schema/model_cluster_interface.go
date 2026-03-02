@@ -34,5 +34,5 @@ func (r *ClusterInterfaceResourceModel) GetSliceIds(ctx context.Context) []strin
 	if r.Address.IsNull() || r.Address.IsUnknown() {
 		return nil
 	}
-	return []string{r.Address.ValueString()}
+	return []string{r.Address.String()}
 }

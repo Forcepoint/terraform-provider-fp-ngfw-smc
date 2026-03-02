@@ -60,5 +60,5 @@ func (r *VirtualVlanPhysicalInterfaceResourceModel) GetSliceIds(ctx context.Cont
 	if r.InterfaceId.IsNull() || r.InterfaceId.IsUnknown() {
 		return nil
 	}
-	return []string{r.InterfaceId.ValueString()}
+	return []string{r.InterfaceId.String()}
 }

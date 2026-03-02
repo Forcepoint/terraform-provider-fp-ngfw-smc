@@ -8,7 +8,8 @@ description: |-
 # smc_inspection_situation_context (Resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a Inspection Situation context. It can contain other groups or individual situation contexts.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a Inspection Situation context. It can contain other groups or individual situation contexts.
 
 
 

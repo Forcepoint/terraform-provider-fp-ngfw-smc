@@ -11,15 +11,15 @@ This represents an internal endpoint for VPN connections, supporting both tunnel
 
 ## Examples
 
-- see [here](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/sdwan/second_vpn_disabled) for a minimal example
+- see [here](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/sdwan/policy_based_vpn/central_gateway_node/main.tf) for a minimal example
 
 This example creates an internal endpoint (used for VPN or routing) tied to a single firewall.
 
 ```hcl
 resource "smc_internal_endpoint" "ep_212_20_1_1" {
   id = format("%s#%s", smc_single_fw.tf_single_fw1.link.internal_gateway,
-    "*/internal_endpoint/212.20.1.1")
-  enabled = true
+  "*/internal_endpoint/212.20.1.1")
+  enabled   = true
   ipsec_vpn = true
 }
 ```

@@ -25,5 +25,5 @@ func (r *AsPathExpressionResourceModel) GetSliceIds(ctx context.Context) []strin
 	if r.Expression.IsNull() || r.Expression.IsUnknown() {
 		return nil
 	}
-	return []string{r.Expression.ValueString()}
+	return []string{r.Expression.String()}
 }

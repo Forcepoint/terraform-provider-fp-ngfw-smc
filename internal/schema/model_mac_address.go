@@ -37,5 +37,5 @@ func (r *MacAddressResourceModel) GetSliceIds(ctx context.Context) []string {
 	if r.Address.IsNull() || r.Address.IsUnknown() {
 		return nil
 	}
-	return []string{r.Address.ValueString()}
+	return []string{r.Address.String()}
 }

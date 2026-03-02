@@ -8,7 +8,8 @@ description: |-
 # smc_firewall_node (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents an individual Firewall Engine Node in the Security Management Client, representing a device that runs firewall software as part of a Firewall Cluster or a Single Firewall.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents an individual Firewall Engine Node in the Security Management Client, representing a device that runs firewall software as part of a Firewall Cluster or a Single Firewall.
 
 
 

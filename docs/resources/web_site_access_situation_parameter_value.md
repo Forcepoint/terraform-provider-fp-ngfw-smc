@@ -8,7 +8,8 @@ description: |-
 # smc_web_site_access_situation_parameter_value (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a web site access parameter value within a situation, allowing for the application of specific web site access rules to the situation's parameters.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a web site access parameter value within a situation, allowing for the application of specific web site access rules to the situation's parameters.
 
 
 

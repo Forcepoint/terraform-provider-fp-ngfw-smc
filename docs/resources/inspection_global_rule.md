@@ -8,7 +8,8 @@ description: |-
 # smc_inspection_global_rule (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents an Inspection Global Rule. It defines for each Situation elements/Situation categories an inspection reaction.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents an Inspection Global Rule. It defines for each Situation elements/Situation categories an inspection reaction.
 
 
 

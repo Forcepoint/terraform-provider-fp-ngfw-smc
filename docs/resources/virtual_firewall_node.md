@@ -8,7 +8,8 @@ description: |-
 # smc_virtual_fw_node (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a Virtual Firewall Engine node in the Security Management Client, which is a virtual device that runs firewall software as part of a Virtual Firewall.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a Virtual Firewall Engine node in the Security Management Client, which is a virtual device that runs firewall software as part of a Virtual Firewall.
 
 
 

@@ -8,7 +8,8 @@ description: |-
 # smc_logical_operator_situation_parameter_value (Sub-resource)
 
 
-⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.This represents a logical operator parameter value within a situation, allowing for the application of logical operations to the situation's parameters.
+⚠️ __Experimental feature, use with caution__. This feature is not yet fully supported and may change without deprecation in future releases.
+This represents a logical operator parameter value within a situation, allowing for the application of logical operations to the situation's parameters.
 
 
 

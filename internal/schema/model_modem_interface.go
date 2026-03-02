@@ -59,5 +59,5 @@ func (r *ModemInterfaceResourceModel) GetSliceIds(ctx context.Context) []string 
 	if r.InterfaceId.IsNull() || r.InterfaceId.IsUnknown() {
 		return nil
 	}
-	return []string{r.InterfaceId.ValueString()}
+	return []string{r.InterfaceId.String()}
 }

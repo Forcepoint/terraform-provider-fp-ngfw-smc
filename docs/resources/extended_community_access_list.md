@@ -11,7 +11,7 @@ This represents an Extended Community Access List, which is used to define a lis
 
 ## Examples
 
-- see [here](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/engines/dynamic_routing/BGP/extended_community_access_list_disabled) for a minimal example
+- see [here](https://github.com/Forcepoint/terraform-provider-fp-ngfw-smc/blob/release/0.0.1/examples/engines/dynamic_routing/BGP/extended_community_access_list) for a minimal example
 
 This example defines an extended BGP community access list.
 
@@ -36,6 +36,8 @@ resource "smc_extended_community_access_list" "extended_community_access_list" {
 - `name` (String) Name of the object.
 - `type` (String) The type of the extended community access list.
 
+## Nested Attributes
+- `entries` (List of Blocks, see [here](attr_abstract_access_list_entry_wrapper.md)) A list of entries in the Extended Community Access List.
 
 ## Readonly Attributes
 - `admin_domain` (String) This represents a Domain. Domains are administrative boundaries that allow you to separate the configuration details and other information in the system for the purpose of limiting administrator access.
